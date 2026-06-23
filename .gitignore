@@ -1,0 +1,34 @@
+# -Core Ignore Files
+## Ignore Python Environment
+myenv
+.venv
+.venv2
+.venv3
+## Ignore .env creadentials
+.env
+## Ignore pycache
+__pycache__
+## Ignore -info
+rag_modules.egg-info/**
+
+# -Folder specific ignore files
+## Ignore vector stores
+.vstore/**
+## Ignore the data
+data/quizzes/**
+data/sources/**
+data/raw_data/**
+cache/**
+## Ignore the results
+results/**
+
+# Keep the empty data folders
+!data/sources/.gitkeep
+!data/quizzes/.gitkeep
+
+# Keep the Base Results
+!results/base_results/
+!results/base_results/**
+
+# Ignore testing jupyter notebook
+_testing.ipynb
