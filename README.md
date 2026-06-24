@@ -1,6 +1,6 @@
 # 📚 RAG Evaluations
 
-**RAG Evaluations** is a framework designed for generating experiments with LLMs using **RAG** and derived techniques in a comprehensive way, based on templates with architectures built on **LangChain**.
+**RAG Evaluations** is a framework designed for generating experiments with LLMs using **RAG** and derived techniques in a comprehensive way, based on templates with architectures built on **LangChain** and vector stores built with ChromaDB.
 
 > This framework was developed as part of an academic research project on LLM evaluation for mathematical reasoning tasks.
 
@@ -9,7 +9,7 @@
 1. [Project Overview](#-i-project-overview)
 2. [Results](#-ii-results)
 3. [Installation and Setup](#-iii-installation-and-setup)
-4. [Usage Manual](#-iv-usage-manual-work-in-progress)
+4. [Usage Manual](#-iv-usage-manual)
 5. [Repository Structure](#-v-repository-structure)
 6. [Contact Information](#-vi-contact-information)
 
@@ -87,7 +87,8 @@ Ensure that Python 3.8 or higher is installed on your system. Then, install the 
 pip install -r requirements.txt
 ```
 
-> **Note:** This project sets `PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python` automatically at runtime to resolve a known compatibility issue between  `chromadb` and `protobuf`. No additional configuration is required.
+> **Note:** This project sets `PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python` automatically at runtime to resolve a known compatibility issue between  `chromadb` and `protobuf`.
+> No additional configuration is required.
 
 ## 🔐 3. Create the `.env` File
 
