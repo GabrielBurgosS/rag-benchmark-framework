@@ -420,3 +420,7 @@ For questions, feedback, or collaboration inquiries, feel free to reach out:
 - **GitHub**: [https://github.com/GabrielBurgosS](https://github.com/GabrielBurgosS)
 
 > 📣 I'm open to feedback, contributions, and interdisciplinary collaborations related to AI, education, and engineering.
+
+## 📄 License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
